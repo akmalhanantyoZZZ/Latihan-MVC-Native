@@ -17,6 +17,11 @@ if ($url == 'home') {
     $controller = new InfoBaruController();
     $controller->detail();
 
+} elseif ($url == 'tentang-kami') {
+    require_once '../app/controllers/TentangKamiController.php';
+    $controller = new TentangKamiController();
+    $controller->index();
+
 } else {
     echo "404 - Halaman tidak ditemukan!";
 }
